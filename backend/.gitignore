@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Runtime data (uploads, locator files, discovery sessions + knowledge.db, Playwright projects, test runs, pipeline runs)
+storage/
+auth_state.json
+discovery_output/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE & OS
+.DS_Store
+.idea
+.vscode
+
+# Testing & Coverage
+.coverage
+htmlcov/
+
+# Claude Code (personal, not shared)
+CLAUDE.local.md
+.claude/settings.local.json

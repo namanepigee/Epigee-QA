@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pytest:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(python manage.py check:*)",
+      "Bash(python manage.py pipeline agents:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.local)",
+      "Read(./.env.bak*)",
+      "Read(./backup-before-restore.sql)",
+      "Read(./storage/projects/*/discovery/auth_state.json)",
+      "Edit(./storage/projects/*/discovery/knowledge.db)",
+      "Bash(rm -rf:*)",
+      "Bash(git push:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(python manage.py reset_data:*)",
+      "Bash(python manage.py flush:*)"
+    ]
+  }
+}

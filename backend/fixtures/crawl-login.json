@@ -1,0 +1,2411 @@
+{
+  "schema_version": "1.1",
+  "page": {
+    "url": "https://sit.mosaicfintechus.com/",
+    "title": "Mosaic CMT",
+    "page_type": "authentication",
+    "status": "discovered",
+    "depth": 0,
+    "first_seen": "2026-11-12T10:57:15.818697+00:00",
+    "last_seen": "2026-11-12T10:57:15.985120+00:00"
+  },
+  "states": [
+    {
+      "state_id": 1,
+      "state_fingerprint": "5cc47b7a1dd18f77c13d30abb40104ae368697eb002eb1f91a137e4a4713923f",
+      "first_seen": "2026-11-12T10:57:15.818697+00:00",
+      "last_seen": "2026-11-12T10:57:15.818697+00:00",
+      "status": "discovered",
+      "element_count": 3,
+      "truncated": false,
+      "elements": [
+        {
+          "element_fingerprint": "f91c5dfaa06077be29a30dfeb7c49ff87b64c33730dbae582e6748e5eab25bde",
+          "element": {
+            "index": 0,
+            "tag": "button",
+            "type": "",
+            "role": null,
+            "control_type": "button",
+            "text": "Sign in with Microsoft",
+            "accessible_name": "Microsoft Logo Sign in with Microsoft",
+            "field_name": null,
+            "aria_label": "",
+            "label": "",
+            "id": null,
+            "id_stable": false,
+            "name": null,
+            "placeholder": null,
+            "title": null,
+            "autocomplete": null,
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": "Microsoft Logo",
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": null,
+            "href_raw": null,
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": null,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": false,
+            "value": null,
+            "visible": true,
+            "parent_context": null,
+            "parent_section": null,
+            "ancestors": [],
+            "form": null,
+            "interaction_kind": null,
+            "logical_name": "Microsoft Logo Sign in with Microsoft",
+            "logical_name_source": "accessible_name",
+            "action_classification": "REQUIRES_VALIDATION",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Microsoft Logo Sign in with Microsoft"
+              },
+              {
+                "strategy": "css_text",
+                "value": "Microsoft Logo Sign in with Microsoft",
+                "priority": 9,
+                "tag": "button"
+              },
+              {
+                "strategy": "css_text",
+                "value": "Sign in with Microsoft",
+                "priority": 9,
+                "tag": "button"
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Microsoft Logo Sign in with Microsoft"
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Microsoft Logo Sign in with Microsoft"
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Microsoft Logo Sign in with Microsoft"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "Microsoft Logo Sign in with Microsoft",
+                    "priority": 9,
+                    "tag": "button"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "Sign in with Microsoft",
+                    "priority": 9,
+                    "tag": "button"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.826105+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Microsoft Logo Sign in with Microsoft"
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Microsoft Logo Sign in with Microsoft"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "button",
+                      "priority": 2,
+                      "name": "Microsoft Logo Sign in with Microsoft"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "Microsoft Logo Sign in with Microsoft",
+                      "priority": 9,
+                      "tag": "button"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "Sign in with Microsoft",
+                      "priority": 9,
+                      "tag": "button"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        },
+        {
+          "element_fingerprint": "e4bb5b214b5dfc5b9c66267a3a0b214055368c48609c1b9134c361db995f4661",
+          "element": {
+            "index": 1,
+            "tag": "button",
+            "type": "button",
+            "role": null,
+            "control_type": "button[type=button]",
+            "text": "Login with Password",
+            "accessible_name": "Login with Password",
+            "field_name": null,
+            "aria_label": "",
+            "label": "",
+            "id": null,
+            "id_stable": false,
+            "name": null,
+            "placeholder": null,
+            "title": null,
+            "autocomplete": null,
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": null,
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": null,
+            "href_raw": null,
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": null,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": false,
+            "value": null,
+            "visible": true,
+            "parent_context": null,
+            "parent_section": null,
+            "ancestors": [],
+            "form": null,
+            "interaction_kind": null,
+            "logical_name": "Login with Password",
+            "logical_name_source": "accessible_name",
+            "action_classification": "REQUIRES_VALIDATION",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Login with Password"
+              },
+              {
+                "strategy": "css_text",
+                "value": "Login with Password",
+                "priority": 9,
+                "tag": "button"
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Login with Password"
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Login with Password"
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Login with Password"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "Login with Password",
+                    "priority": 9,
+                    "tag": "button"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.826105+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Login with Password"
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Login with Password"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "button",
+                      "priority": 2,
+                      "name": "Login with Password"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "Login with Password",
+                      "priority": 9,
+                      "tag": "button"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        },
+        {
+          "element_fingerprint": "bad251dd8d80c4246762ebbcc64c86d527fdbf0f605ef19121ffade0333926e6",
+          "element": {
+            "index": 2,
+            "tag": "a",
+            "type": "",
+            "role": null,
+            "control_type": "a",
+            "text": "contact",
+            "accessible_name": "contact",
+            "field_name": null,
+            "aria_label": "",
+            "label": "",
+            "id": null,
+            "id_stable": false,
+            "name": null,
+            "placeholder": null,
+            "title": null,
+            "autocomplete": null,
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": null,
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": "mailto:info@mosaicinsurance.com",
+            "href_raw": "mailto:info@mosaicinsurance.com",
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": null,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": false,
+            "value": null,
+            "visible": true,
+            "parent_context": null,
+            "parent_section": null,
+            "ancestors": [],
+            "form": null,
+            "interaction_kind": null,
+            "logical_name": "contact",
+            "logical_name_source": "accessible_name",
+            "action_classification": "SAFE_TO_EXPLORE",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "link",
+                "priority": 2,
+                "name": "contact"
+              },
+              {
+                "strategy": "href_nav",
+                "value": "mailto:info@mosaicinsurance.com",
+                "priority": 7,
+                "container": "aside"
+              },
+              {
+                "strategy": "href_nav",
+                "value": "mailto:info@mosaicinsurance.com",
+                "priority": 7,
+                "container": "header"
+              },
+              {
+                "strategy": "href_nav",
+                "value": "mailto:info@mosaicinsurance.com",
+                "priority": 7,
+                "container": "nav"
+              },
+              {
+                "strategy": "href",
+                "value": "mailto:info@mosaicinsurance.com",
+                "priority": 8
+              },
+              {
+                "strategy": "css_text",
+                "value": "contact",
+                "priority": 9,
+                "tag": "a"
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "role",
+                "value": "link",
+                "priority": 2,
+                "name": "contact"
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "role",
+                  "value": "link",
+                  "priority": 2,
+                  "name": "contact"
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "link",
+                    "priority": 2,
+                    "name": "contact"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "href_nav",
+                    "value": "mailto:info@mosaicinsurance.com",
+                    "priority": 7,
+                    "container": "aside"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "href_nav",
+                    "value": "mailto:info@mosaicinsurance.com",
+                    "priority": 7,
+                    "container": "header"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "href_nav",
+                    "value": "mailto:info@mosaicinsurance.com",
+                    "priority": 7,
+                    "container": "nav"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "href",
+                    "value": "mailto:info@mosaicinsurance.com",
+                    "priority": 8
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "contact",
+                    "priority": 9,
+                    "tag": "a"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.826105+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "role",
+                  "value": "link",
+                  "priority": 2,
+                  "name": "contact"
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "link",
+                    "priority": 2,
+                    "name": "contact"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "link",
+                      "priority": 2,
+                      "name": "contact"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "href_nav",
+                      "value": "mailto:info@mosaicinsurance.com",
+                      "priority": 7,
+                      "container": "aside"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "href_nav",
+                      "value": "mailto:info@mosaicinsurance.com",
+                      "priority": 7,
+                      "container": "header"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "href_nav",
+                      "value": "mailto:info@mosaicinsurance.com",
+                      "priority": 7,
+                      "container": "nav"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "href",
+                      "value": "mailto:info@mosaicinsurance.com",
+                      "priority": 8
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "contact",
+                      "priority": 9,
+                      "tag": "a"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        }
+      ],
+      "opened_by": [],
+      "opens": [
+        {
+          "transition_id": 1,
+          "source_url": "https://sit.mosaicfintechus.com/",
+          "source_state_id": 1,
+          "target_url": "https://sit.mosaicfintechus.com/",
+          "target_state_id": 2,
+          "trigger": {
+            "action": "click",
+            "element_name": "Login with password",
+            "source_state_id": 1,
+            "trigger_type": "password_login_expansion"
+          },
+          "result": {
+            "status": "executed",
+            "result_type": "authentication_form_expanded"
+          },
+          "execution_status": "executed",
+          "created_at": "2026-11-12T10:57:15.986150+00:00",
+          "direction": "outgoing"
+        }
+      ]
+    },
+    {
+      "state_id": 2,
+      "state_fingerprint": "d0a6d7372073b37a05ea7762f39d67bf106fd7c96559d8853b32f580cec27189",
+      "first_seen": "2026-11-12T10:57:15.986150+00:00",
+      "last_seen": "2026-11-12T10:57:15.986150+00:00",
+      "status": "discovered",
+      "element_count": 7,
+      "truncated": false,
+      "elements": [
+        {
+          "element_fingerprint": "f91c5dfaa06077be29a30dfeb7c49ff87b64c33730dbae582e6748e5eab25bde",
+          "element": {
+            "index": 0,
+            "tag": "button",
+            "type": "",
+            "role": null,
+            "control_type": "button",
+            "text": "Sign in with Microsoft",
+            "accessible_name": "Microsoft Logo Sign in with Microsoft",
+            "field_name": null,
+            "aria_label": "",
+            "label": "",
+            "id": null,
+            "id_stable": false,
+            "name": null,
+            "placeholder": null,
+            "title": null,
+            "autocomplete": null,
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": "Microsoft Logo",
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": null,
+            "href_raw": null,
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": null,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": false,
+            "value": null,
+            "visible": true,
+            "parent_context": null,
+            "parent_section": null,
+            "ancestors": [],
+            "form": null,
+            "interaction_kind": null,
+            "logical_name": "Microsoft Logo Sign in with Microsoft",
+            "logical_name_source": "accessible_name",
+            "action_classification": "REQUIRES_VALIDATION",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Microsoft Logo Sign in with Microsoft"
+              },
+              {
+                "strategy": "css_text",
+                "value": "Microsoft Logo Sign in with Microsoft",
+                "priority": 9,
+                "tag": "button"
+              },
+              {
+                "strategy": "css_text",
+                "value": "Sign in with Microsoft",
+                "priority": 9,
+                "tag": "button"
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Microsoft Logo Sign in with Microsoft"
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Microsoft Logo Sign in with Microsoft"
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Microsoft Logo Sign in with Microsoft"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "Microsoft Logo Sign in with Microsoft",
+                    "priority": 9,
+                    "tag": "button"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "Sign in with Microsoft",
+                    "priority": 9,
+                    "tag": "button"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.986150+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Microsoft Logo Sign in with Microsoft"
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Microsoft Logo Sign in with Microsoft"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "button",
+                      "priority": 2,
+                      "name": "Microsoft Logo Sign in with Microsoft"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "Microsoft Logo Sign in with Microsoft",
+                      "priority": 9,
+                      "tag": "button"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "Sign in with Microsoft",
+                      "priority": 9,
+                      "tag": "button"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        },
+        {
+          "element_fingerprint": "dc8f2529b9b5fee7f928c898aac97f872a69d8d3f02b36cee9a704c4d1008d06",
+          "element": {
+            "index": 1,
+            "tag": "input",
+            "type": "email",
+            "role": null,
+            "control_type": "input[type=email]",
+            "text": "",
+            "accessible_name": "​",
+            "field_name": "​",
+            "aria_label": "",
+            "label": "​",
+            "id": ":r1:",
+            "id_stable": false,
+            "name": "email",
+            "placeholder": "Enter your username",
+            "title": null,
+            "autocomplete": "email",
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": null,
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": null,
+            "href_raw": null,
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": false,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": true,
+            "value": null,
+            "visible": true,
+            "parent_context": {
+              "type": "form",
+              "name": ""
+            },
+            "parent_section": null,
+            "ancestors": [],
+            "form": {
+              "id": null,
+              "role": null
+            },
+            "interaction_kind": null,
+            "logical_name": "​",
+            "logical_name_source": "dom_label_or_attribute",
+            "action_classification": "BLOCKED",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "textbox",
+                "priority": 2,
+                "name": "​"
+              },
+              {
+                "strategy": "label",
+                "value": "​",
+                "priority": 3
+              },
+              {
+                "strategy": "name",
+                "value": "email",
+                "priority": 5
+              },
+              {
+                "strategy": "placeholder",
+                "value": "Enter your username",
+                "priority": 6
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "name",
+                "value": "email",
+                "priority": 5
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "name",
+                  "value": "email",
+                  "priority": 5
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "textbox",
+                    "priority": 2,
+                    "name": "​"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "label",
+                    "value": "​",
+                    "priority": 3
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "name",
+                    "value": "email",
+                    "priority": 5
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "placeholder",
+                    "value": "Enter your username",
+                    "priority": 6
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.986150+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "name",
+                  "value": "email",
+                  "priority": 5
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "name",
+                    "value": "email",
+                    "priority": 5
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "textbox",
+                      "priority": 2,
+                      "name": "​"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "label",
+                      "value": "​",
+                      "priority": 3
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "name",
+                      "value": "email",
+                      "priority": 5
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "placeholder",
+                      "value": "Enter your username",
+                      "priority": 6
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        },
+        {
+          "element_fingerprint": "0ed6067e0a1fc40d7f04bb810265b4de3037df8c27341fdd01afc8bd8ca9626a",
+          "element": {
+            "index": 2,
+            "tag": "input",
+            "type": "password",
+            "role": null,
+            "control_type": "input[type=password]",
+            "text": "",
+            "accessible_name": "​",
+            "field_name": "​",
+            "aria_label": "",
+            "label": "​",
+            "id": ":r2:",
+            "id_stable": false,
+            "name": "password",
+            "placeholder": "Enter your password",
+            "title": null,
+            "autocomplete": "new-password",
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": null,
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": null,
+            "href_raw": null,
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": false,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": true,
+            "value": null,
+            "visible": true,
+            "parent_context": {
+              "type": "form",
+              "name": ""
+            },
+            "parent_section": null,
+            "ancestors": [],
+            "form": {
+              "id": null,
+              "role": null
+            },
+            "interaction_kind": null,
+            "logical_name": "​",
+            "logical_name_source": "dom_label_or_attribute",
+            "action_classification": "BLOCKED",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "textbox",
+                "priority": 2,
+                "name": "​"
+              },
+              {
+                "strategy": "label",
+                "value": "​",
+                "priority": 3
+              },
+              {
+                "strategy": "name",
+                "value": "password",
+                "priority": 5
+              },
+              {
+                "strategy": "placeholder",
+                "value": "Enter your password",
+                "priority": 6
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "name",
+                "value": "password",
+                "priority": 5
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "name",
+                  "value": "password",
+                  "priority": 5
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "textbox",
+                    "priority": 2,
+                    "name": "​"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "label",
+                    "value": "​",
+                    "priority": 3
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "name",
+                    "value": "password",
+                    "priority": 5
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "placeholder",
+                    "value": "Enter your password",
+                    "priority": 6
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.986150+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "name",
+                  "value": "password",
+                  "priority": 5
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "name",
+                    "value": "password",
+                    "priority": 5
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "textbox",
+                      "priority": 2,
+                      "name": "​"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "label",
+                      "value": "​",
+                      "priority": 3
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "name",
+                      "value": "password",
+                      "priority": 5
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "placeholder",
+                      "value": "Enter your password",
+                      "priority": 6
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        },
+        {
+          "element_fingerprint": "ca02b6d08b6992d995a411cb9f7fdc5768997022907a2295d0548ced3a35cd60",
+          "element": {
+            "index": 3,
+            "tag": "button",
+            "type": "button",
+            "role": null,
+            "control_type": "button[type=button]",
+            "text": "Forgot Password?",
+            "accessible_name": "Forgot Password?",
+            "field_name": null,
+            "aria_label": "",
+            "label": "",
+            "id": null,
+            "id_stable": false,
+            "name": null,
+            "placeholder": null,
+            "title": null,
+            "autocomplete": null,
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": null,
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": null,
+            "href_raw": null,
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": null,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": false,
+            "value": null,
+            "visible": true,
+            "parent_context": {
+              "type": "form",
+              "name": ""
+            },
+            "parent_section": null,
+            "ancestors": [],
+            "form": {
+              "id": null,
+              "role": null
+            },
+            "interaction_kind": null,
+            "logical_name": "Forgot Password?",
+            "logical_name_source": "accessible_name",
+            "action_classification": "REQUIRES_VALIDATION",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Forgot Password?"
+              },
+              {
+                "strategy": "css_text",
+                "value": "Forgot Password?",
+                "priority": 9,
+                "tag": "button"
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Forgot Password?"
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Forgot Password?"
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Forgot Password?"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "Forgot Password?",
+                    "priority": 9,
+                    "tag": "button"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.986150+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Forgot Password?"
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Forgot Password?"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "button",
+                      "priority": 2,
+                      "name": "Forgot Password?"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "Forgot Password?",
+                      "priority": 9,
+                      "tag": "button"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        },
+        {
+          "element_fingerprint": "067eca38d8b130a7b56419f0920da4b2098c4f5fc4363c071e8ddddb837a3c16",
+          "element": {
+            "index": 4,
+            "tag": "button",
+            "type": "button",
+            "role": null,
+            "control_type": "button[type=button]",
+            "text": "Close",
+            "accessible_name": "Close",
+            "field_name": null,
+            "aria_label": "",
+            "label": "",
+            "id": null,
+            "id_stable": false,
+            "name": null,
+            "placeholder": null,
+            "title": null,
+            "autocomplete": null,
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": null,
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": null,
+            "href_raw": null,
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": null,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": false,
+            "value": null,
+            "visible": true,
+            "parent_context": {
+              "type": "form",
+              "name": ""
+            },
+            "parent_section": null,
+            "ancestors": [],
+            "form": {
+              "id": null,
+              "role": null
+            },
+            "interaction_kind": null,
+            "logical_name": "Close",
+            "logical_name_source": "accessible_name",
+            "action_classification": "SAFE_TO_EXPLORE",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Close"
+              },
+              {
+                "strategy": "css_text",
+                "value": "Close",
+                "priority": 9,
+                "tag": "button"
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Close"
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Close"
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Close"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "Close",
+                    "priority": 9,
+                    "tag": "button"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.986150+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Close"
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Close"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "button",
+                      "priority": 2,
+                      "name": "Close"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "Close",
+                      "priority": 9,
+                      "tag": "button"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        },
+        {
+          "element_fingerprint": "45329459d1cfcf8716b3d717ea1adadca3db5f0d76e3fe93681d194137eaae9c",
+          "element": {
+            "index": 5,
+            "tag": "button",
+            "type": "button",
+            "role": null,
+            "control_type": "button[type=button]",
+            "text": "Login",
+            "accessible_name": "Login",
+            "field_name": null,
+            "aria_label": "",
+            "label": "",
+            "id": null,
+            "id_stable": false,
+            "name": null,
+            "placeholder": null,
+            "title": null,
+            "autocomplete": null,
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": null,
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": null,
+            "href_raw": null,
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": true,
+            "checked": null,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": false,
+            "value": null,
+            "visible": true,
+            "parent_context": {
+              "type": "form",
+              "name": ""
+            },
+            "parent_section": null,
+            "ancestors": [],
+            "form": {
+              "id": null,
+              "role": null
+            },
+            "interaction_kind": null,
+            "logical_name": "Login",
+            "logical_name_source": "accessible_name",
+            "action_classification": "BLOCKED",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Login"
+              },
+              {
+                "strategy": "css_text",
+                "value": "Login",
+                "priority": 9,
+                "tag": "button"
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "role",
+                "value": "button",
+                "priority": 2,
+                "name": "Login"
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Login"
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": false,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Login"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "Login",
+                    "priority": 9,
+                    "tag": "button"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.986150+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "role",
+                  "value": "button",
+                  "priority": 2,
+                  "name": "Login"
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "button",
+                    "priority": 2,
+                    "name": "Login"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "button",
+                      "priority": 2,
+                      "name": "Login"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "Login",
+                      "priority": 9,
+                      "tag": "button"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        },
+        {
+          "element_fingerprint": "4ccf218beb8fd5b5276c420d596603321b2101135ca6c71c5f6bdca474f5a545",
+          "element": {
+            "index": 6,
+            "tag": "a",
+            "type": "",
+            "role": null,
+            "control_type": "a",
+            "text": "contact",
+            "accessible_name": "contact",
+            "field_name": null,
+            "aria_label": "",
+            "label": "",
+            "id": null,
+            "id_stable": false,
+            "name": null,
+            "placeholder": null,
+            "title": null,
+            "autocomplete": null,
+            "test_id": null,
+            "svg_title": null,
+            "img_alt": null,
+            "icon_class": null,
+            "sibling_trigger_for": null,
+            "sibling_aria_label": null,
+            "href": "mailto:info@mosaicinsurance.com",
+            "href_raw": "mailto:info@mosaicinsurance.com",
+            "download": false,
+            "aria_expanded": null,
+            "aria_controls": null,
+            "aria_haspopup": null,
+            "disabled": false,
+            "checked": null,
+            "selected": null,
+            "required": false,
+            "multiple": false,
+            "options": null,
+            "sensitive": false,
+            "value": null,
+            "visible": true,
+            "parent_context": {
+              "type": "form",
+              "name": ""
+            },
+            "parent_section": null,
+            "ancestors": [],
+            "form": null,
+            "interaction_kind": null,
+            "logical_name": "contact",
+            "logical_name_source": "accessible_name",
+            "action_classification": "SAFE_TO_EXPLORE",
+            "locator_candidates": [
+              {
+                "strategy": "role",
+                "value": "link",
+                "priority": 2,
+                "name": "contact"
+              },
+              {
+                "strategy": "href_nav",
+                "value": "mailto:info@mosaicinsurance.com",
+                "priority": 7,
+                "container": "aside"
+              },
+              {
+                "strategy": "href_nav",
+                "value": "mailto:info@mosaicinsurance.com",
+                "priority": 7,
+                "container": "header"
+              },
+              {
+                "strategy": "href_nav",
+                "value": "mailto:info@mosaicinsurance.com",
+                "priority": 7,
+                "container": "nav"
+              },
+              {
+                "strategy": "href",
+                "value": "mailto:info@mosaicinsurance.com",
+                "priority": 8
+              },
+              {
+                "strategy": "css_text",
+                "value": "contact",
+                "priority": 9,
+                "tag": "a"
+              }
+            ],
+            "locator_validation": {
+              "selected_locator": {
+                "strategy": "role",
+                "value": "link",
+                "priority": 2,
+                "name": "contact"
+              },
+              "validation_status": "validated",
+              "identification_status": "unique_visible",
+              "action_ready": false,
+              "actionability_status": "not_checked",
+              "selected_candidate_validation": {
+                "candidate": {
+                  "strategy": "role",
+                  "value": "link",
+                  "priority": 2,
+                  "name": "contact"
+                },
+                "count": 1,
+                "unique": true,
+                "visible": true,
+                "enabled": true,
+                "actionable": null,
+                "valid": true
+              },
+              "candidates": [
+                {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "link",
+                    "priority": 2,
+                    "name": "contact"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "href_nav",
+                    "value": "mailto:info@mosaicinsurance.com",
+                    "priority": 7,
+                    "container": "aside"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "href_nav",
+                    "value": "mailto:info@mosaicinsurance.com",
+                    "priority": 7,
+                    "container": "header"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "href_nav",
+                    "value": "mailto:info@mosaicinsurance.com",
+                    "priority": 7,
+                    "container": "nav"
+                  },
+                  "count": 0,
+                  "unique": false,
+                  "visible": false,
+                  "enabled": false,
+                  "actionable": null,
+                  "valid": false
+                },
+                {
+                  "candidate": {
+                    "strategy": "href",
+                    "value": "mailto:info@mosaicinsurance.com",
+                    "priority": 8
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                {
+                  "candidate": {
+                    "strategy": "css_text",
+                    "value": "contact",
+                    "priority": 9,
+                    "tag": "a"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                }
+              ]
+            }
+          },
+          "locators": [
+            {
+              "validation_status": "validated",
+              "updated_at": "2026-11-12T10:57:15.986150+00:00",
+              "validation": {
+                "selected_locator": {
+                  "strategy": "role",
+                  "value": "link",
+                  "priority": 2,
+                  "name": "contact"
+                },
+                "validation_status": "validated",
+                "identification_status": "unique_visible",
+                "action_ready": false,
+                "actionability_status": "not_checked",
+                "selected_candidate_validation": {
+                  "candidate": {
+                    "strategy": "role",
+                    "value": "link",
+                    "priority": 2,
+                    "name": "contact"
+                  },
+                  "count": 1,
+                  "unique": true,
+                  "visible": true,
+                  "enabled": true,
+                  "actionable": null,
+                  "valid": true
+                },
+                "candidates": [
+                  {
+                    "candidate": {
+                      "strategy": "role",
+                      "value": "link",
+                      "priority": 2,
+                      "name": "contact"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "href_nav",
+                      "value": "mailto:info@mosaicinsurance.com",
+                      "priority": 7,
+                      "container": "aside"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "href_nav",
+                      "value": "mailto:info@mosaicinsurance.com",
+                      "priority": 7,
+                      "container": "header"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "href_nav",
+                      "value": "mailto:info@mosaicinsurance.com",
+                      "priority": 7,
+                      "container": "nav"
+                    },
+                    "count": 0,
+                    "unique": false,
+                    "visible": false,
+                    "enabled": false,
+                    "actionable": null,
+                    "valid": false
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "href",
+                      "value": "mailto:info@mosaicinsurance.com",
+                      "priority": 8
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  },
+                  {
+                    "candidate": {
+                      "strategy": "css_text",
+                      "value": "contact",
+                      "priority": 9,
+                      "tag": "a"
+                    },
+                    "count": 1,
+                    "unique": true,
+                    "visible": true,
+                    "enabled": true,
+                    "actionable": null,
+                    "valid": true
+                  }
+                ]
+              }
+            }
+          ],
+          "interactions": []
+        }
+      ],
+      "opened_by": [
+        {
+          "transition_id": 1,
+          "source_url": "https://sit.mosaicfintechus.com/",
+          "source_state_id": 1,
+          "target_url": "https://sit.mosaicfintechus.com/",
+          "target_state_id": 2,
+          "trigger": {
+            "action": "click",
+            "element_name": "Login with password",
+            "source_state_id": 1,
+            "trigger_type": "password_login_expansion"
+          },
+          "result": {
+            "status": "executed",
+            "result_type": "authentication_form_expanded"
+          },
+          "execution_status": "executed",
+          "created_at": "2026-11-12T10:57:15.986150+00:00",
+          "direction": "outgoing"
+        }
+      ],
+      "opens": []
+    }
+  ],
+  "transitions": [
+    {
+      "transition_id": 1,
+      "source_url": "https://sit.mosaicfintechus.com/",
+      "source_state_id": 1,
+      "target_url": "https://sit.mosaicfintechus.com/",
+      "target_state_id": 2,
+      "trigger": {
+        "action": "click",
+        "element_name": "Login with password",
+        "source_state_id": 1,
+        "trigger_type": "password_login_expansion"
+      },
+      "result": {
+        "status": "executed",
+        "result_type": "authentication_form_expanded"
+      },
+      "execution_status": "executed",
+      "created_at": "2026-11-12T10:57:15.986150+00:00",
+      "direction": "outgoing"
+    }
+  ]
+}

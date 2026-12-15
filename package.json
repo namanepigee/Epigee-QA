@@ -1,0 +1,22 @@
+{
+  "name": "epigee-ai-qa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Epigee AI QA monorepo (Django + LangGraph backend, React + Vite frontend)",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "cd backend && .venv/bin/python manage.py runserver 4000",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "dev": "npm run dev:backend & npm run dev:frontend & wait",
+    "test:backend": "cd backend && .venv/bin/python -m pytest",
+    "test:frontend": "npm --workspace=frontend test",
+    "test": "npm run test:backend && npm run test:frontend",
+    "check:backend": "cd backend && .venv/bin/python manage.py check",
+    "check:frontend": "cd frontend && ./node_modules/.bin/tsc --noEmit",
+    "check": "npm run check:backend && npm run check:frontend",
+    "build:frontend": "npm --workspace=frontend run build",
+    "build": "npm run build:frontend"
+  }
+}

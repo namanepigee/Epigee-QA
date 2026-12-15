@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: epigee_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: epigee_user
+      POSTGRES_PASSWORD: epigee_password
+      POSTGRES_DB: epigee_qa_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

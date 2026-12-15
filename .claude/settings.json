@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(**/.env)",
+      "Read(**/.env.local)",
+      "Edit(.env)",
+      "Edit(**/.env)",
+      "Edit(**/.env.local)",
+      "Read(**/auth_state.json)",
+      "Edit(**/auth_state.json)",
+      "Read(**/knowledge.db)",
+      "Edit(**/knowledge.db)",
+      "Read(backend/storage/**)",
+      "Edit(backend/storage/**)"
+    ]
+  }
+}

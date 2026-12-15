@@ -1,0 +1,302 @@
+{
+  "$schema": "https://epigee.internal/schemas/testcase.v1.json",
+  "schema_version": "1.0.0",
+  "metadata": {
+    "projectId": "proj_fintech_core",
+    "documentId": "doc_brd_funds_transfer_v2",
+    "generatedAt": "2026-10-29T18:00:00.000Z",
+    "aiModel": "gemini-2.5-pro",
+    "totalRequirements": 2,
+    "totalCases": 2,
+    "ambiguityFlagCount": 1
+  },
+  "document": {
+    "id": "doc_brd_funds_transfer_v2",
+    "projectId": "proj_fintech_core",
+    "title": "Retail Funds Transfer & OTP Verification Specification",
+    "filename": "BRD_Retail_Funds_Transfer_v2.pdf",
+    "mimeType": "application/pdf",
+    "fileSizeBytes": 245100,
+    "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "version": "2.1",
+    "processingStatus": "COMPLETED",
+    "errorInformation": null,
+    "metadata": {
+      "author": "Enterprise Banking Architecture Group",
+      "approvedDate": "2026-10-15"
+    },
+    "createdAt": "2026-10-29T17:45:00.000Z",
+    "updatedAt": "2026-10-29T17:50:00.000Z"
+  },
+  "requirements": [
+    {
+      "id": "req_ft_001",
+      "requirementCode": "REQ-FT-001",
+      "category": "Funds Transfer",
+      "summary": "Domestic wire transfer initiation requires two-factor SMS OTP authentication",
+      "description": "Any wire transfer exceeding $500.00 USD must prompt the user for a 6-digit SMS OTP prior to debiting the funding account.",
+      "acceptanceCriteria": [
+        "Transfers >= $500 trigger OTP challenge modal",
+        "OTP expires after 180 seconds",
+        "Failed attempts locked after 3 consecutive invalid submissions"
+      ],
+      "priority": "Critical",
+      "sourceSection": "Section 4.1.2 - Wire Transaction Limits & MFA",
+      "sourcePage": 14,
+      "sourceParagraph": "Paragraph 3: 'For risk mitigation, any outbound domestic transfer equal to or exceeding five hundred dollars requires synchronous verification...'",
+      "isAmbiguous": false,
+      "ambiguityNotes": null,
+      "assumptions": [
+        "SMS gateway maintains 99.9% uptime SLA",
+        "User mobile number is pre-verified in profile"
+      ]
+    },
+    {
+      "id": "req_ft_002",
+      "requirementCode": "REQ-FT-002",
+      "category": "Balance Validation",
+      "summary": "Real-time insufficient balance pre-flight check before transfer submission",
+      "description": "The system must inspect ledger available balance before presenting the OTP modal, declining immediately if funds are insufficient.",
+      "acceptanceCriteria": [
+        "Immediate inline error banner if transfer amount > ledger balance",
+        "Disables OTP request trigger button"
+      ],
+      "priority": "High",
+      "sourceSection": "Section 4.1.5 - Pre-flight Ledger Verification",
+      "sourcePage": 16,
+      "sourceParagraph": "Paragraph 1: 'Before dispatching one-time passcodes, available funds must be queried against the core ledger...'",
+      "isAmbiguous": true,
+      "ambiguityNotes": "BRD does not specify whether pending hold transactions are deducted from available balance calculation.",
+      "assumptions": [
+        "Standard ledger API responds within 300ms"
+      ]
+    }
+  ],
+  "testCases": [
+    {
+      "id": "tc_wire_otp_success_001",
+      "stableCode": "TC-FT-OTP-001",
+      "requirementCodes": ["REQ-FT-001"],
+      "title": "Verify successful funds transfer with valid 6-digit SMS OTP verification",
+      "description": "Confirms happy-path transfer >= $500 triggers OTP modal and posts transaction upon valid entry.",
+      "type": "E2E",
+      "priority": "P0",
+      "preConditions": [
+        "Authenticated user with verified phone number",
+        "Active checking account with available balance >= $1,000.00"
+      ],
+      "postConditions": [
+        "Account balance debited by $500.00",
+        "Transaction receipt confirmation displayed with unique reference ID"
+      ],
+      "assumptions": [
+        "Mock OTP SMS gateway active with test code 123456"
+      ],
+      "automationReadiness": "REQUIRES_DISCOVERY",
+      "status": "APPROVED",
+      "tags": ["smoke", "transfers", "security", "mfa"],
+      "testData": [
+        {
+          "key": "transferAmount",
+          "value": "500.00",
+          "dataType": "number",
+          "description": "Threshold trigger amount for OTP prompt",
+          "isMasked": false
+        },
+        {
+          "key": "testOtpCode",
+          "value": "123456",
+          "dataType": "string",
+          "description": "Static sandbox OTP for verification",
+          "isMasked": true
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "navigate",
+          "description": "Navigate to retail funds transfer portal",
+          "locator": null,
+          "requiresDiscovery": false,
+          "inputData": "/transfers/domestic",
+          "expectedResult": "Domestic transfer initiation form is displayed",
+          "timeoutMs": 8000,
+          "assertions": [
+            {
+              "id": "as_01",
+              "assertionType": "URL_CONTAINS",
+              "operator": "CONTAINS",
+              "locator": null,
+              "expectedValue": "/transfers/domestic",
+              "description": "Current URL contains transfer route",
+              "isCritical": true
+            }
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "action": "fill",
+          "description": "Enter destination account and amount",
+          "locator": {
+            "strategy": "testid",
+            "value": "input-transfer-amount",
+            "description": "Input field for numeric transfer amount",
+            "alternatives": [
+              { "strategy": "css", "value": "input[name='amount']" }
+            ]
+          },
+          "requiresDiscovery": false,
+          "inputData": "500.00",
+          "expectedResult": "Amount field populated with $500.00",
+          "timeoutMs": 5000,
+          "assertions": []
+        },
+        {
+          "stepNumber": 3,
+          "action": "click",
+          "description": "Submit transfer initiation button",
+          "locator": {
+            "strategy": "unresolved_discovery",
+            "value": "DISCOVERY_REQUIRED: submit_transfer_button",
+            "description": "Submit action button inside transfer drawer",
+            "alternatives": []
+          },
+          "requiresDiscovery": true,
+          "inputData": null,
+          "expectedResult": "OTP verification modal opens with phone number hint",
+          "timeoutMs": 10000,
+          "assertions": [
+            {
+              "id": "as_02",
+              "assertionType": "VISIBILITY",
+              "operator": "EQUALS",
+              "locator": {
+                "strategy": "testid",
+                "value": "otp-verification-dialog"
+              },
+              "expectedValue": "visible",
+              "description": "OTP challenge modal is visible on screen",
+              "isCritical": true
+            }
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "action": "fill",
+          "description": "Enter valid OTP and confirm submission",
+          "locator": {
+            "strategy": "testid",
+            "value": "input-otp-code"
+          },
+          "requiresDiscovery": false,
+          "inputData": "123456",
+          "expectedResult": "Receipt page displays transfer confirmation reference",
+          "timeoutMs": 12000,
+          "assertions": [
+            {
+              "id": "as_03",
+              "assertionType": "TEXT_EQUALS",
+              "operator": "CONTAINS",
+              "locator": {
+                "strategy": "testid",
+                "value": "transfer-status-message"
+              },
+              "expectedValue": "Transfer Completed Successfully",
+              "description": "Confirmation headline is displayed",
+              "isCritical": true
+            }
+          ]
+        }
+      ],
+      "assertions": [],
+      "version": 1,
+      "isApproved": true
+    },
+    {
+      "id": "tc_wire_insufficient_funds_002",
+      "stableCode": "TC-FT-BAL-002",
+      "requirementCodes": ["REQ-FT-001", "REQ-FT-002"],
+      "title": "Verify rejection and inline warning when transfer exceeds ledger balance",
+      "description": "Tests negative path: transfer amount higher than ledger balance blocks OTP step and displays error banner.",
+      "type": "Regression",
+      "priority": "P1",
+      "preConditions": [
+        "Authenticated customer with $100.00 available ledger balance"
+      ],
+      "postConditions": [
+        "No funds debited",
+        "OTP modal is never displayed"
+      ],
+      "assumptions": [],
+      "automationReadiness": "REQUIRES_DISCOVERY",
+      "status": "REVIEWED",
+      "tags": ["negative", "validation", "transfers"],
+      "testData": [
+        {
+          "key": "excessiveAmount",
+          "value": "750.00",
+          "dataType": "number",
+          "description": "Amount exceeding $100 balance",
+          "isMasked": false
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "action": "navigate",
+          "description": "Go to transfers portal",
+          "locator": null,
+          "requiresDiscovery": false,
+          "inputData": "/transfers/domestic",
+          "expectedResult": "Form renders",
+          "timeoutMs": 5000,
+          "assertions": []
+        },
+        {
+          "stepNumber": 2,
+          "action": "fill",
+          "description": "Input excessive amount",
+          "locator": {
+            "strategy": "testid",
+            "value": "input-transfer-amount"
+          },
+          "requiresDiscovery": false,
+          "inputData": "750.00",
+          "expectedResult": "Amount field populated",
+          "timeoutMs": 5000,
+          "assertions": []
+        },
+        {
+          "stepNumber": 3,
+          "action": "assert",
+          "description": "Check inline error display",
+          "locator": {
+            "strategy": "unresolved_discovery",
+            "value": "DISCOVERY_REQUIRED: insufficient_funds_alert"
+          },
+          "requiresDiscovery": true,
+          "inputData": null,
+          "expectedResult": "Inline error message warns about insufficient funds",
+          "timeoutMs": 5000,
+          "assertions": [
+            {
+              "id": "as_04",
+              "assertionType": "TEXT_EQUALS",
+              "operator": "CONTAINS",
+              "locator": {
+                "strategy": "unresolved_discovery",
+                "value": "DISCOVERY_REQUIRED: error_banner"
+              },
+              "expectedValue": "Insufficient funds available for transfer",
+              "description": "Verify exact warning copy",
+              "isCritical": true
+            }
+          ]
+        }
+      ],
+      "assertions": [],
+      "version": 1,
+      "isApproved": false
+    }
+  ]
+}

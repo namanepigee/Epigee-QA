@@ -1,0 +1,23 @@
+# Backend (Django API, LangGraph orchestrator, stages 02-05)
+Django>=6.0,<7
+djangorestframework>=3.16
+django-cors-headers>=4.6
+psycopg[binary]>=3.2
+python-dotenv>=1.0
+pydantic>=2.9
+langgraph>=1.0
+google-genai>=1.0
+httpx>=0.27
+pypdf>=5.0
+mammoth>=1.8
+openpyxl>=3.1
+cryptography>=43
+
+# Stage 01 discovery engine + stage 05 test runs (then run: playwright install chromium)
+playwright>=1.48
+pytest>=8
+pytest-playwright>=0.6
+
+# Backend tests
+pytest-django>=4.9
+pytest-asyncio>=0.24
